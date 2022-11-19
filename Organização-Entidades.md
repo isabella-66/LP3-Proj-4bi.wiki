@@ -1,6 +1,3 @@
-# CINEMA
-
-***
 ## USUÁRIO (Isa)
 
 ### Atributos ~
@@ -21,7 +18,7 @@
 * Dados de um funcionário;
 * Botões deletar e atualizar.
 
-<br><br>
+***
 
 ## FILME (Isa)
 
