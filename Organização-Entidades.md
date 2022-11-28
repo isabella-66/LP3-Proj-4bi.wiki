@@ -1,4 +1,4 @@
-## USUÁRIO (Isa)
+## USUÁRIO / EMPLOYEE (Isa)
 
 ### Atributos ~
 * Id / Id int;
