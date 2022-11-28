@@ -45,3 +45,42 @@
 * Botões deletar e atualizar filme;
 * Botões CRUD sessão;
 * Botão detalhar sala.
+
+***
+
+## SALAS DE CINEMA (Ana)
+
+### Atributos ~
+*Id;
+*Número;
+*Número de assentos;
+*Corredor (localização);
+
+
+### Páginas ~
+**Principal**
+* Tabela listando todas as salas de cinema;
+* Botões CRUD - deletar, atualizar e visualizar.
+
+**Detalhes**
+* Dados da sala de cinema - id, número, número de assentos e corredor.
+
+***
+
+## HORÁRIOS DE LIMPEZA (Ana)
+
+### Atributos ~
+*Id;
+*Horário de início;
+*Horário de término;
+*Funcionário;
+*Sala;
+
+
+### Páginas ~
+**Principal**
+* Tabela listando todas os horários de limpeza;
+* Botões CRUD - deletar, atualizar e visualizar.
+
+**Detalhes**
+* Dados do horário de limpeza - id, horário de início, horário de término, funcionário e sala.
