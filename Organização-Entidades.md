@@ -51,10 +51,10 @@
 ## SALAS DE CINEMA (Ana)
 
 ### Atributos ~
-*Id;
-*Número;
-*Número de assentos;
-*Corredor (localização);
+* Id;
+* Número;
+* Número de assentos;
+* Corredor (localização);
 
 
 ### Páginas ~
@@ -70,11 +70,11 @@
 ## HORÁRIOS DE LIMPEZA (Ana)
 
 ### Atributos ~
-*Id;
-*Horário de início;
-*Horário de término;
-*Funcionário;
-*Sala;
+* Id;
+* Horário de início;
+* Horário de término;
+* Funcionário;
+* Sala;
 
 
 ### Páginas ~
