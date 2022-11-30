@@ -41,4 +41,16 @@ Id INT UNIQUE NOT NULL,<br>
 Number INT UNIQUE NOT NULL,<br>
 NumberSeats INT NOT NULL,<br>
 Hall VARCHAR(20) NOT NULL<br>
+);<br><br>
+
+CREATE TABLE Films (<br>
+Id INT UNIQUE NOT NULL,<br>
+Title VARCHAR(40) NOT NULL,<br>
+Director VARCHAR(100) NOT NULL,<br>
+Description VARCHAR(80) NOT NULL,<br>
+Ticket INT NOT NULL,<br>
+DaySession INT NOT NULL,<br>
+MonthSession VARCHAR(20) NOT NULL,<br>
+HourSession INT NOT NULL,<br>
+MovieTheater INT NOT NULL<br>
 );
