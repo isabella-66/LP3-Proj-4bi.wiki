@@ -1,13 +1,12 @@
-## USUÁRIO / EMPLOYEE (Isa)
+## USUÁRIO (Isa)
 
 ### Atributos ~
-* Id / Id int;
-* Nome / Name string;
-* Sobrenome / Lastname string;
-* Data de nascimento / Birth string;
-* Cargo / Occupation string;
-* Horário de entrada / EntryTime TimeSpan;
-* Horário de saída / DepartureTime TimeSpan.
+* Id / Id;
+* Nome / Name;
+* Sobrenome / Lastname;
+* Cargo / Occupation;
+* Horário de entrada / EntryTime;
+* Horário de saída / DepartureTime.
 
 
 ### Páginas ~
