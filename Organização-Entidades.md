@@ -40,7 +40,7 @@
 
 **Detalhes**
 * Dados do filme;
-* Tabela com listagem de sessões e seus dados (horário, sala e quantidade de ingressos);
+* Sessões e seus dados (horário, sala e quantidade de ingressos);
 * Botões deletar e atualizar filme;
 * Botão detalhar sala.
 
