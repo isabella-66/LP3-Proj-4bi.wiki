@@ -16,7 +16,7 @@
 
 **Detalhes**
 * Dados de um funcionário;
-* Botões deletar e atualizar.
+* Botões atualizar.
 
 ***
 
@@ -27,9 +27,10 @@
 * Título / Title;
 * Direção / Director;
 * Sinopse / Description;
-* Duração;
 * Quantidade de ingressos / Ticket;
-* Horário da sessão / Session;
+* Horário da sessão / DaySession;
+* Horário da sessão / MonthSession;
+* Horário da sessão / HourSession;
 * Sala / MovieTheater.
 
 
@@ -40,8 +41,8 @@
 
 **Detalhes**
 * Dados do filme;
-* Sessões e seus dados (horário, sala e quantidade de ingressos);
-* Botões deletar e atualizar filme;
+* Sessão e seus dados;
+* Botões atualizar filme;
 * Botão detalhar sala.
 
 ***
