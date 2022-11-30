@@ -23,14 +23,14 @@
 ## FILME (Isa)
 
 ### Atributos ~
-* Id;
-* Título;
-* Direção;
-* Sinopse;
+* Id / Id;
+* Título / Title;
+* Direção / Director;
+* Sinopse / Description;
 * Duração;
-* Quantidade de ingressos;
-* Horário da sessão;
-* Sala.
+* Quantidade de ingressos / Ticket;
+* Horário da sessão / Session;
+* Sala / MovieTheater.
 
 
 ### Páginas ~
@@ -42,7 +42,6 @@
 * Dados do filme;
 * Tabela com listagem de sessões e seus dados (horário, sala e quantidade de ingressos);
 * Botões deletar e atualizar filme;
-* Botões CRUD sessão;
 * Botão detalhar sala.
 
 ***
@@ -85,7 +84,7 @@
 * Dados do horário de limpeza - id, horário de início, horário de término, funcionário e sala.
 
 
-## Loja (Gustavo)
+## LOJA (Gustavo)
 
 ### Atributos ~
 * Id;
@@ -106,7 +105,7 @@
 
 ***
 
-## Produtos (Gustavo)
+## PRODUTOS (Gustavo)
 
 ### Atributos ~
 * Id;
