@@ -29,11 +29,6 @@ ALTER TABLE Products<br>
 ADD FOREIGN KEY (StoreId)<br>
 REFERENCES Stores(Id);<br>
 
-INSERT INTO Stores (Id, Name, Description)<br>
-VALUES (1, 'Loja 1', 'Descricao loja loja');<br>
-INSERT INTO Products (Id, Name, Price, Description, Quantity, StoreId)<br>
-VALUES (1, 'Produto 1', 22, 'Descricao produto', 10, 1);<br><br>
-
 CREATE TABLE CleaningTimes (<br>
 Id INT UNIQUE NOT NULL,<br>
 StartTime TIME NOT NULL,<br>
