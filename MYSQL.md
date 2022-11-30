@@ -1,0 +1,11 @@
+CREATE proj4bi;
+USE proj4bi;
+
+CREATE TABLE Employees (
+Id INT UNIQUE NOT NULL,
+Name VARCHAR(20) NOT NULL,
+Lastname VARCHAR(120) NOT NULL,
+Occupation VARCHAR(80) NOT NULL,
+EntryTime INT NOT NULL,
+DepartureTime INT NOT NULL
+);
