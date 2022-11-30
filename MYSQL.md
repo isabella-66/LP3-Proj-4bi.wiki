@@ -13,14 +13,14 @@ CREATE TABLE Employees (<br>
 CREATE TABLE Stores (<br>
 Id INT UNIQUE NOT NULL,<br>
 Name VARCHAR(20) NOT NULL,<br>
-Description VARCHAR(20) NOT NULL<br>
+Description VARCHAR(200) NOT NULL<br>
 );<br><br>
 
 CREATE TABLE Products (<br>
 Id INT UNIQUE NOT NULL,<br>
 Name VARCHAR(20) NOT NULL,<br>
 Price FLOAT NOT NULL,<br>
-Description VARCHAR(20) NOT NULL,<br>
+Description VARCHAR(200) NOT NULL,<br>
 Quantity INT NOT NULL,<br>
 StoreId INT NOT NULL<br>
 );<br><br>
