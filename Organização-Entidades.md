@@ -83,3 +83,46 @@
 
 **Detalhes**
 * Dados do horário de limpeza - id, horário de início, horário de término, funcionário e sala.
+
+
+## Loja (Gustavo)
+
+### Atributos ~
+* Id;
+* Name;
+* Description;
+
+
+### Páginas ~
+**Principal**
+* Tabela listando todos as lojas;
+* Botões CRUD.
+
+**Detalhes**
+* Dados da loja
+* Botões deletar e atualizar
+* Dados dos produtos associados
+* CRUD dos produtos
+
+***
+
+## Produtos (Gustavo)
+
+### Atributos ~
+* Id;
+* Name;
+* Price;
+* Description;
+* Quantity;
+* StoreId;
+
+### Páginas ~
+**Principal**
+* Tabela listando todos os produtos;
+* Botões de detalhes, atualizar e remover.
+
+**Detalhes**
+* Dados do produto;
+* Botões deletar e atualizar produto;
+
+***
