@@ -2,5 +2,5 @@
 * # FILME / FILM (ISA)
 * # HORÁRIOS DE LIMPEZA (ANA)
 * # SALAS DE CINEMA (ANA)
-* # LOJAS DE COMIDA (GU)
-* # COMIDAS (GU)
+* # Loja / Store (GU)
+* # Produtos / Product (GU)
