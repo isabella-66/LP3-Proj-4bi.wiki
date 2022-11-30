@@ -47,7 +47,7 @@ CREATE TABLE Films (<br>
 Id INT UNIQUE NOT NULL,<br>
 Title VARCHAR(40) NOT NULL,<br>
 Director VARCHAR(100) NOT NULL,<br>
-Description VARCHAR(80) NOT NULL,<br>
+Description VARCHAR(500) NOT NULL,<br>
 Ticket INT NOT NULL,<br>
 DaySession INT NOT NULL,<br>
 MonthSession VARCHAR(20) NOT NULL,<br>
