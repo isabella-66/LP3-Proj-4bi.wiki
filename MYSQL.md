@@ -32,4 +32,18 @@ REFERENCES Stores(Id);<br>
 INSERT INTO Stores (Id, Name, Description)<br>
 VALUES (1, 'Loja 1', 'Descricao loja loja');<br>
 INSERT INTO Products (Id, Name, Price, Description, Quantity, StoreId)<br>
-VALUES (1, 'Produto 1', 22, 'Descricao produto', 10, 1);<br>
+VALUES (1, 'Produto 1', 22, 'Descricao produto', 10, 1);<br><br>
+
+CREATE TABLE CleaningTimes (<br>
+Id INT UNIQUE NOT NULL,<br>
+StartTime TIME NOT NULL,<br>
+EndTime TIME NOT NULL,<br>
+Employee VARCHAR(30) NOT NULL<br>
+);<br><br>
+
+CREATE TABLE MovieTheaters (<br>
+Id INT UNIQUE NOT NULL,<br>
+Number INT UNIQUE NOT NULL,<br>
+NumberSeats INT NOT NULL,<br>
+Hall VARCHAR(20) NOT NULL<br>
+);
